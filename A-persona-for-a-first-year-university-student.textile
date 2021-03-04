@@ -18,5 +18,5 @@ The owner drives the car up to Jeremy and gives Jeremy the key. Jeremy drives to
 
 **User stories from Jeremy's scenario**
 1. As a car seeker I want to quickly rent a car at a low cost whenever I want.
-2. As a car seeker I want to be able to see all available cars near me and all of their car information.
+2. As a car seeker I want to be able to see all available cars near me and all of the cars' information.
 3. As a car lender I want to be notified when my car is requested and review the requester's information so I can confirm or deny the deal.
