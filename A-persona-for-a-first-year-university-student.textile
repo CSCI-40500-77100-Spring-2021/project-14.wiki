@@ -14,3 +14,9 @@ Jeremy needs to rent a car so he could travel faster and let the car carry the g
 Jeremy opens the EasyCar web application and registers for a renter's account. Then, he uploads the front and back of his driver's license and enters his payment information. When he finishes, a map of where Jeremy is at shows up, along with pop-ups that show available cars near him ready to be rented. Jeremy goes for the nearest car available, confirms the payment, and waits 3 minutes for the car owner to confirm the deal.
 
 The owner drives the car up to Jeremy and gives Jeremy the key. Jeremy drives to the grocery store and quickly buys what he needs. Since the parking didn't take too long, Jeremy does not need to pay extra fees for parking time. He quickly gets back to his apartment, brings the groceries to his room, and drives the car back to the owner.
+
+
+**User stories from Jeremy's scenario**
+1. As a car seeker I want to quickly rent a car at a low cost whenever I want.
+2. As a car seeker I want to be able to see all available cars near me and all of their car information.
+3. As a car lender I want to be notified when my car is requested and review the requester's information so I can confirm or deny the deal.
