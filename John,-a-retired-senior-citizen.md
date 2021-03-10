@@ -22,7 +22,7 @@ John goes back home and starts to clean his dog. After an hour John receives a n
 
 ### User stories from John’s scenario.
 
-As a car lender I want to lend my car at a reasonable profit whenever I want. 
-I don’t want to drive too far to give my car to a renter. 
-I want to see my car in the same condition when I receive it as it was when I gave the car to the renter. 
-If my car is being parked for a comparatively long amount of time then I want extra profit after the deal. 
+* As a car lender I want to lend my car at a reasonable profit whenever I want. 
+* I don’t want to drive too far to give my car to a renter. 
+* I want to see my car in the same condition when I receive it as it was when I gave the car to the renter. 
+* If my car is being parked for a comparatively long amount of time then I want extra profit after the deal. 
