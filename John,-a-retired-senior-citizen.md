@@ -1,4 +1,4 @@
-### **John, a retired senior citizen. **
+### John, a retired senior citizen.
 
 John, Age 72, is a retired fashion designer. He lives in Buffalo, New York with a pet dog in his own apartment. John completed his undergraduate degree in fashion-designing from NYU in 1980. He didn’t attend a graduate school but he started full-time as a fashion-designer just six months after graduating from NYU. John had been a fashion designer in New York City for over three decades. 
 
@@ -6,7 +6,7 @@ John lived in New York City for most of his life and always used his private car
 
 However, after first six months John observed that he is hardly ever using his car even in Buffalo. He normally drives once or twice a week. But he cannot sell his car as there are no other source of communication in Buffalo and he might require to use his vehicle due to an emergency situation. Therefore, John wants to use EasyCar web application to lend his car to verified drivers who would responsibly use his car for a short amount of time so that his vehicle is not sitting unproductively. Moreover, as John is retired he can earn some extra income from the ones who would rent his vehicle via EasyCar web application. 
 
-### **John’s scenario: using EasyCar to lend his car during his leisure. **
+### John’s scenario: using EasyCar to lend his car during his leisure.
 
 John is a retired fashion designer living in Buffalo, New York. He has a car but he hardly ever uses it. In one hand, he doesn’t want to drive unnecessarily and waste gas. On the other hand, if doesn’t drive his car often then moisture, fuel tank and overall health of his car would get worse over time. John also has to pay his taxes and insurance cost. He considered selling his car but then he won’t be able to use it in special occasions or weekends or be able to drive somewhere distant from his home address. 
 
@@ -20,7 +20,7 @@ John sets his availability to “available”. Then his car becomes available fo
 
 John goes back home and starts to clean his dog. After an hour John receives a notification that the renter is driving back to him. The renter reaches John’s apartment after 10 minutes and gives him back the car and the car-keys. John received his car just the way he left it. Though John made profits out of lending his car, he was hoping that the renter would take more time in parking as that could provide him extra fees. 
 
-**### User stories from John’s scenario**
+### User stories from John’s scenario.
 
 As a car lender I want to lend my car at a reasonable profit whenever I want. 
 I don’t want to drive too far to give my car to a renter. 
