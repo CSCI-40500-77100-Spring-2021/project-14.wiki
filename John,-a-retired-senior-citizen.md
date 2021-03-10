@@ -1,0 +1,28 @@
+### **John, a retired senior citizen. **
+
+John, Age 72, is a retired fashion designer. He lives in Buffalo, New York with a pet dog in his own apartment. John completed his undergraduate degree in fashion-designing from NYU in 1980. He didn’t attend a graduate school but he started full-time as a fashion-designer just six months after graduating from NYU. John had been a fashion designer in New York City for over three decades. 
+
+John lived in New York City for most of his life and always used his private car for communication. Despite his workplace being in Manhattan he lived in Queens and for his comfort and preference he commuted in his own car. However, after his retirement John did not drive his car as he used to. Since, he did not have office anymore he rarely travelled to Manhattan. He could do all his groceries from nearby supermarkets and his gym was just 5 minutes walk from his home. Most of his close friends were also from the same neighborhood. Therefore, he did not have many causes to drive. John did consider selling his car but as he was shifting to Buffalo he decided not to sell his car as the city was unknown to him. Also, Buffalo does not have an easy and accessible transportation like MTA in New York. 
+
+However, after first six months John observed that he is hardly ever using his car even in Buffalo. He normally drives once or twice a week. But he cannot sell his car as there are no other source of communication in Buffalo and he might require to use his vehicle due to an emergency situation. Therefore, John wants to use EasyCar web application to lend his car to verified drivers who would responsibly use his car for a short amount of time so that his vehicle is not sitting unproductively. Moreover, as John is retired he can earn some extra income from the ones who would rent his vehicle via EasyCar web application. 
+
+### **John’s scenario: using EasyCar to lend his car during his leisure. **
+
+John is a retired fashion designer living in Buffalo, New York. He has a car but he hardly ever uses it. In one hand, he doesn’t want to drive unnecessarily and waste gas. On the other hand, if doesn’t drive his car often then moisture, fuel tank and overall health of his car would get worse over time. John also has to pay his taxes and insurance cost. He considered selling his car but then he won’t be able to use it in special occasions or weekends or be able to drive somewhere distant from his home address. 
+
+Therefore, to make sure that his car is healthy and he can cover some of the insurance cost, or more such as achieving extra income, John thinks about lending his car. John researched rent a car or Uber or similar services. However, John saw that the he would need to lend his car in a regular basis and won’t have access to his vehicle in an emergency or special situations. Lastly, John chooses EasyCar so that he can lend his car in his leisure time and don’t need to worry about vehicle costs or special occasions where he is required to drive. People would rent his car for a small amount of time and give his car back to him when they are done and he would make a small profit through these. 
+
+John opens EasyCar web application and registers for a lender’s account. He inputs his contact information and location where he parks the car. Then he provides details on his car like car color, model, car number etc. Later the application asks him for important verification documents for proof. Such as fitness record, car insurance, tax papers etc. Despite, not having severe computer or smartphone knowledge, John comfortably uploads all these informations. Later he is asked to provide a picture of his car that the potential renters would witness while they are choosing their car for rent. John takes a front, back and side-view photographs of his car and uploads them in the web application. After he finishes, the system verifies all the input data provided by John and confirms his registration. 
+
+John sees that he has an option for his car’s availability. He can easily make his car available for renting and also can make it unavailable whenever he wants while the car is not being driven by a renter. All he needs to do is confirm it by clicking a button. 
+
+John sets his availability to “available”. Then his car becomes available for renting in renter’s page. After some time John received a notification. He sees that someone wants to rent his car nearby. The potential customer seemed willing to drive to the nearest Walmart. John drives his car to the renter’s location in 3 minutes and give the keys and the car to the renter. 
+
+John goes back home and starts to clean his dog. After an hour John receives a notification that the renter is driving back to him. The renter reaches John’s apartment after 10 minutes and gives him back the car and the car-keys. John received his car just the way he left it. Though John made profits out of lending his car, he was hoping that the renter would take more time in parking as that could provide him extra fees. 
+
+**### User stories from John’s scenario**
+
+As a car lender I want to lend my car at a reasonable profit whenever I want. 
+I don’t want to drive too far to give my car to a renter. 
+I want to see my car in the same condition when I receive it as it was when I gave the car to the renter. 
+If my car is being parked for a comparatively long amount of time then I want extra profit after the deal. 
