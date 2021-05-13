@@ -1,6 +1,8 @@
 # Microservice
 
-Our microservice can be used by users from anywhere and through any computer or operating system from [here](https://protected-dawn-84514.herokuapp.com/)
+Our microservice can be used by users from anywhere and through any computer or operating system from the following link:
+
+https://protected-dawn-84514.herokuapp.com/
 
 ## Design
 ![Design diagram](https://ibb.co/cCX1p8c)
