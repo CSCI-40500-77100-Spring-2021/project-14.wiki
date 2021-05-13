@@ -3,7 +3,7 @@
 Our microservice can be used by users from anywhere and through any computer or operating system from [here](https://protected-dawn-84514.herokuapp.com/)
 
 ## Design
-
+![Design diagram](https://ibb.co/cCX1p8c)
 * When the link is accessed, the microservice will return "/home" page route via .get method.
 * Next if you press the "Register" button, you will be taken to the "/register" page. There you can sign-up in our application database by providing your email and password. Once signed up, you can view our "landing" page via "/landing" route.
 * If you are already signed up, you can press the "Login" button that will take you to "/login" page. There you can enter your email and password that are saved in the database. It will then take you to "/landing" page. If you enter wrong password, you will be taken to the "/errorPage"
