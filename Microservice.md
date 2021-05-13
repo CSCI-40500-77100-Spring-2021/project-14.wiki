@@ -10,7 +10,7 @@ https://protected-dawn-84514.herokuapp.com/
 * If you are already signed up, you can press the "Login" button that will take you to "/login" page. There you can enter your email and password that are saved in the database. It will then take you to "/landing" page. If you enter wrong password, you will be taken to the "/errorPage"
 
 **Diagram:**                 
-![Design diagram](https://i.ibb.co/z7HrL2h/Cam-Scanner-05-12-2021-23-39n-1.jpg)
+![Design diagram](https://i.ibb.co/19JnBc9/Design-diagram.png)
 
 ## REST API:
 `.get` API calls were used to render the pages to users where `.post` API calls were used for user data input in "register" and "login" pages
